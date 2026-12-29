@@ -58,7 +58,7 @@ public class AmazonLocker {
     }
 }
 
-public class Compartment{
+class Compartment{
     private final CompartmentSize size;
     private CompartmentStatus status;
 
@@ -81,7 +81,7 @@ public class Compartment{
     }
 
 }
-public class AccessToken{
+class AccessToken{
     String code;
     Date ExpirationDate;
     Compartment compartment;
@@ -97,9 +97,9 @@ public class AccessToken{
     }
 }
 
-public enum CompartmentSize{
+enum CompartmentSize{
     SMALL, MEDIUM, LARGE
 }
-public enum CompartmentStatus{
+enum CompartmentStatus{
     AVAILABLE, OCCUPIED
 }

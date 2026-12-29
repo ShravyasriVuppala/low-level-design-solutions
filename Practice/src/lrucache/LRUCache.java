@@ -2,8 +2,8 @@ package lrucache;
 /*
     Requirements
     1. Store item (k-v) in the cache
-    2. retrieve item using k which make it recently use
-    3. update/delete item from the cache
+    2. Retrieve item using k which makes it recently used
+    3. Update/delete item from the cache
     4. Eviction - remove least recently used when capacity exceeds
 
  */
